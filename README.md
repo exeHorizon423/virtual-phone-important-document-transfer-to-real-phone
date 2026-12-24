@@ -1,11 +1,5 @@
 <div align="center">
 
-```text
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
- VIRTUAL PHONE IMPORTANT DOCUMENT
-      TRANSFER TO REAL PHONE
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-```
 
 # Virtual Phone Important Document Transfer to Real Phone
 
@@ -17,7 +11,7 @@ No Google Drive. No Telegram. No phone number.
 ![Backend](https://img.shields.io/badge/backend-Flask%20%2B%20SQLite-14d6c0?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-14d6c0?style=flat-square)
 
-[The problem](#the-problem) · [How it works](#how-it-works) · [What to install where](#what-to-install-where) · [Zero cost](#zero-cost-no-hosting-to-buy) · [What you can send](#what-you-can-send) · [Install](#install) · [First run](#first-run) · [Admin console](#admin-console) · [Troubleshooting](#troubleshooting) · [Credits](#credits) · [License](#license)
+[The problem](#the-problem) Â· [How it works](#how-it-works) Â· [What to install where](#what-to-install-where) Â· [Zero cost](#zero-cost-no-hosting-to-buy) Â· [What you can send](#what-you-can-send) Â· [Install](#install) Â· [First run](#first-run) Â· [Admin console](#admin-console) Â· [Troubleshooting](#troubleshooting) Â· [Credits](#credits) Â· [License](#license)
 
 </div>
 
@@ -25,7 +19,7 @@ No Google Drive. No Telegram. No phone number.
 
 ## The problem
 
-In **[Google AI Studio](https://aistudio.google.com)** you can open **Build ↄ1�7 New app**, describe an app in a prompt, and the app runs inside a **Virtual Phone** in your browser. The app is built, but it only lives in that virtual phone. You cannot easily get the APK, or any file, out of it and onto your own phone.
+In **[Google AI Studio](https://aistudio.google.com)** you can open **Build â†„1¤7 New app**, describe an app in a prompt, and the app runs inside a **Virtual Phone** in your browser. The app is built, but it only lives in that virtual phone. You cannot easily get the APK, or any file, out of it and onto your own phone.
 
 Sending the file through Google Drive, Telegram or WhatsApp is slow, needs sign-ins, and often a phone number.
 
@@ -36,10 +30,7 @@ Sending the file through Google Drive, Telegram or WhatsApp is slow, needs sign-
 ## How it works
 
 ```text
-  ┌─┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7        upload         ┌─┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7        download       ┌─┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7
-  ┄1�7  VIRTUAL PHONE     ┄1�7 ┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7▄1�7 ┄1�7  YOUR MAIN ANDROID PHONE ┄1�7 ┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7▄1�7 ┄1�7   REAL PHONE   ┄1�7
-  ┄1�7  (Google AI Studio)┄1�7   Cloudflare link     ┄1�7  Termux + this app       ┄1�7   same Cloudflare     ┄1�7   any browser  ┄1�7
-  └─┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7                       └─┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7        link           └─┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7┄1�7
+   (Google AI Studio)â”„1¤7   Cloudflare link     â”„1¤7  Termux + this app       â”„1¤7   same Cloudflare     â”„
 ```
 
 1. Run the app in **Termux** on your main phone.
@@ -118,7 +109,7 @@ Things to know:
 **Transfer**
 - **Private upload:** every file gets its **own password**. Only people who know it can download.
 - **Public upload:** any logged-in user can browse and download.
-- **Fast parallel uploads:** files are cut into 4 1�78 MB parts, 4 parts at a time, with a real progress bar, live speed and **automatic retry** if the connection drops. Parts stay under Cloudflare's request limit.
+- **Fast parallel uploads:** files are cut into 4â€„1¤78 MB parts, 4 parts at a time, with a real progress bar, live speed and **automatic retry** if the connection drops. Parts stay under Cloudflare's request limit.
 - Low RAM use: files are streamed to disk and never loaded into memory.
 
 **Accounts & friends**
@@ -178,26 +169,26 @@ Your accounts and files are kept: they live in the `nexora_data` folder, which `
 ## First run
 
 ```text
-  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”
    VIRTUAL PHONE IMPORTANT DOCUMENT
         TRANSFER TO REAL PHONE
-  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”
         Developed by exeHorizon423
 
   Use a CUSTOM port?  (Y = custom port, N = default port 5000) [y/N]: y
   Enter port [8080]: 8080
-  ✄1�7 Local server started   http://127.0.0.1:8080
+  âœ„1¤7 Local server started   http://127.0.0.1:8080
     Data folder: .../nexora_data   |   Accounts: 0
 
   Start Cloudflare tunnel (public link)? [Y/n]: y
-  ⠄1�7 Getting your public link ready, please wait... 14s
+  â „1¤7 Getting your public link ready, please wait... 14s
 
 https://something.trycloudflare.com
 ```
 
 1. **Port:** answer `Y` and type any free port from 1024 up (for example `8080`), or `N` for the default `5000`. It is remembered, and on the next start you can keep it or pick a new one.
 2. **Server** starts on that port.
-3. **Tunnel:** answer `Y` and wait about 10 1�740 seconds. The link is printed only after it really opens, so you will not see "site can't be reached".
+3. **Tunnel:** answer `Y` and wait about 10â€„1¤740 seconds. The link is printed only after it really opens, so you will not see "site can't be reached".
 4. Open the link on **both phones**.
 
 The link is **new every time** you start the app. Copy the new one each session.
@@ -274,7 +265,7 @@ Every library above keeps its own license and copyright. This project is **not a
 
 
 > [!IMPORTANT]
-> ### �9�8 Quick Link Handoff: open the app on the Virtual Phone
+> ### ”9Ý8 Quick Link Handoff: open the app on the Virtual Phone
 > The Virtual Phone keyboard is separate from your Real Phone keyboard, so you cannot type or paste the Cloudflare link there. Save the link on **your own GitHub repository** from the Real Phone instead, then open it with one tap on the Virtual Phone.
 
 > [!WARNING]
@@ -302,7 +293,7 @@ Every library above keeps its own license and copyright. This project is **not a
 | 2 | Leave Termux **running in the background** with the wake lock on |
 | 3 | Copy the link |
 | 4 | Log in to GitHub **on the Real Phone** and open your repository's main page |
-| 5 | Tap the **�7�5** icon next to **About** (not the repository *Settings* tab) |
+| 5 | Tap the **7±5** icon next to **About** (not the repository *Settings* tab) |
 | 6 | In **Edit repository details**, tap the **Website** field. It says *Enter a valid URL* |
 | 7 | Paste the full link, starting with `https://` |
 | 8 | Tap **Save changes** |
@@ -328,12 +319,12 @@ Open `http://127.0.0.1:PORT` (the local address Termux prints) or the same publi
 
 </details>
 
-### �9�4 Forgot the repository name? Your profile name is enough
+### ”9ä4 Forgot the repository name? Your profile name is enough
 
 Every **public** repository is listed on its owner's profile page, and anyone can see that page **from any phone or browser without logging in**. So the Virtual Phone only needs your **profile name**. It then finds the repository by itself:
 
 ```text
-github.com/YOUR-PROFILE-NAME   ��   Repositories   ��   your repository   ��   link under About
+github.com/YOUR-PROFILE-NAME   ¡ú   Repositories   ¡ú   your repository   ¡ú   link under About
 ```
 
 | Your profile name (examples) | Open this on the Virtual Phone |
@@ -345,7 +336,7 @@ github.com/YOUR-PROFILE-NAME   ��   Repositories   ��   your repository   ��   l
 If you know the repository name too, you can go straight to it, for example `github.com/rahul-dev/my-transfer-link`.
 
 > [!NOTE]
-> **The link changes.** Cloudflare makes a **new link every time** you start the app. Each session, repeat Part 1 steps 3 to 8: paste the new link in the **Website** field and tap **Save changes**. On a phone browser, if you cannot see the �7�5 icon, switch to **Desktop site**.
+> **The link changes.** Cloudflare makes a **new link every time** you start the app. Each session, repeat Part 1 steps 3 to 8: paste the new link in the **Website** field and tap **Save changes**. On a phone browser, if you cannot see the 7±5 icon, switch to **Desktop site**.
 
 > [!WARNING]
 > The **Website** field of a public repository is visible to everyone. Clear it when you finish, so nobody else can use your link.
