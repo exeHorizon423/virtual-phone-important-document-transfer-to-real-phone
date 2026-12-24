@@ -17,7 +17,7 @@ No Google Drive. No Telegram. No phone number.
 ![Backend](https://img.shields.io/badge/backend-Flask%20%2B%20SQLite-14d6c0?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-14d6c0?style=flat-square)
 
-[The problem](#the-problem) | [How it works](#how-it-works) | [What to install where](#what-to-install-where) | [Quick Link Handoff](#quick-link-handoff-open-the-app-on-the-virtual-phone) | [Zero cost](#zero-cost-no-hosting-to-buy) | [What you can send](#what-you-can-send) | [Install](#install) | [First run](#first-run) | [Admin console](#admin-console) | [Troubleshooting](#troubleshooting) | [Credits](#credits) | [License](#license)
+[The problem](#the-problem) | [How it works](#how-it-works) | [What to install where](#what-to-install-where) | [Quick Link Handoff](#quick-link-handoff-open-the-app-on-the-virtual-phone) | [Zero cost](#zero-cost-no-hosting-to-buy) | [What you can send](#what-you-can-send) | [Install](#install) | [First run](#first-run) | [Admin console](#admin-console) | [Troubleshooting](#troubleshooting) | 
 
 </div>
 
