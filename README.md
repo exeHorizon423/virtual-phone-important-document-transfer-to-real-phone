@@ -19,7 +19,7 @@ No Google Drive. No Telegram. No phone number.
 
 ## The problem
 
-In **[Google AI Studio](https://aistudio.google.com)** you can open **Build â†„1¤7 New app**, describe an app in a prompt, and the app runs inside a **Virtual Phone** in your browser. The app is built, but it only lives in that virtual phone. You cannot easily get the APK, or any file, out of it and onto your own phone.
+In **[Google AI Studio](https://aistudio.google.com)** you can open **Build New app**, describe an app in a prompt, and the app runs inside a **Virtual Phone** in your browser. The app is built, but it only lives in that virtual phone. You cannot easily get the APK, or any file, out of it and onto your own phone.
 
 Sending the file through Google Drive, Telegram or WhatsApp is slow, needs sign-ins, and often a phone number.
 
@@ -30,7 +30,7 @@ Sending the file through Google Drive, Telegram or WhatsApp is slow, needs sign-
 ## How it works
 
 ```text
-   (Google AI Studio)â”„1¤7   Cloudflare link     â”„1¤7  Termux + this app       â”„1¤7   same Cloudflare     â”„
+   (Google AI Studio) (Open my apps and llink pest chrome)„
 ```
 
 1. Run the app in **Termux** on your main phone.
